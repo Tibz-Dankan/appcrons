@@ -8,10 +8,10 @@ import (
 
 const MaintenanceMessage = "Appcrons is undergoing a maintenance, try again later"
 
-// Hardcoded window for the Render -> Neon Postgres migration.
+// Hardcoded window for the AWS Postgres -> PlanetScale Postgres migration.
 const (
-	maintenanceWindowStartStr = "2026-08-26T22:00:00+03:00"
-	maintenanceWindowEndStr   = "2026-08-27T01:25:00+03:00"
+	maintenanceWindowStartStr = "2026-12-09T18:10:00+03:00"
+	maintenanceWindowEndStr   = "2026-12-09T19:00:00+03:00"
 )
 
 var (
