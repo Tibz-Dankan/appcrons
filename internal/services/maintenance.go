@@ -11,7 +11,7 @@ const MaintenanceMessage = "Appcrons is undergoing a maintenance, try again late
 // Hardcoded window for the AWS Postgres -> PlanetScale Postgres migration.
 const (
 	maintenanceWindowStartStr = "2026-12-09T19:00:00+03:00"
-	maintenanceWindowEndStr   = "2026-12-09T20:00:00+03:00"
+	maintenanceWindowEndStr   = "2026-12-09T20:30:00+03:00"
 )
 
 var (
